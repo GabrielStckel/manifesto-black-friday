@@ -28,9 +28,9 @@ async function visit(country, { ok = true, refuse = false, gpc = false, path = "
 }
 
 const queueOf = (result) => result.window.fbq.queue.map((args) => Array.from(args));
-const ACTIVE = [["init", "489930819102829", {}, { agent: "lovable" }], ["track", "PageView"]];
+const ACTIVE = [["init", "489930819102829", {}, { agent: "lovable" }]];
 
-test("BR: queues exactly init and PageView, SDK injected immediately and once", async () => {
+test("BR: queues exactly init (PageView comes from GTM), SDK injected immediately and once", async () => {
   expect(META_PIXEL_ID).toBe("489930819102829");
   const result = await visit("BR");
   runInNewContext(result.script, result.context);

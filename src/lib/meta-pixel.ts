@@ -52,7 +52,6 @@ function bootstrapMetaPixel(pixelId: string) {
       window._fbq = pixel;
     }
     window.fbq("init", pixelId, {}, { agent: "lovable" });
-    window.fbq("track", "PageView");
     if (!document.getElementById("manifesto-meta-sdk")) {
       const script = document.createElement("script");
       script.id = "manifesto-meta-sdk";
