@@ -15,9 +15,6 @@ describe("Black Friday checkout rules", () => {
     expect(url.searchParams.get("sck")).toBe("abc");
     expect(url.searchParams.getAll("custom")).toEqual(["x", "y"]);
   });
-  test("monthly offer uses 5int9ubm", () => {
-    expect(new URL(buildCheckoutUrl("mensal")).searchParams.get("off")).toBe("5int9ubm");
-  });
   test("campaign ends at 23:59 Brasília on November 30 2026", () => {
     expect(BF_FIM).toBe(Date.UTC(2026, 11, 1, 2, 59));
   });

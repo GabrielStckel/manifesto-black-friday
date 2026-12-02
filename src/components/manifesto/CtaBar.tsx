@@ -20,10 +20,10 @@ export function CtaBar({ resumo, botao }: CtaBarType) {
     elements.forEach(el => observer.observe(el));
     return () => observer.disconnect();
   }, []);
-  const parts = resumo.split(/(12x R\$ 79|R\$ 97\/mês)/g);
+  const parts = resumo.split(/(12x de R\$ 79)/g);
   const floatingCta = <div aria-hidden={!visivel} className={`floating-cta ${visivel ? "is-visible" : ""}`}>
     <ManifestoCta href="#planos" arrow={false} tabIndex={visivel ? undefined : -1}>
-      {botao} · {parts.map((part, index) => /^(12x R\$ 79|R\$ 97\/mês)$/.test(part) ? <strong key={index}>{part}</strong> : part)}
+      {botao} · {parts.map((part, index) => /^12x de R\$ 79$/.test(part) ? <strong key={index}>{part}</strong> : part)}
     </ManifestoCta>
   </div>;
   return TEM_VSL ? <div className={VSL_REVELAR}>{floatingCta}</div> : floatingCta;

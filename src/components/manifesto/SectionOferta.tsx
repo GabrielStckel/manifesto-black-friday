@@ -6,7 +6,7 @@ import { SectionShell } from "./SectionShell";
 import { Reveal } from "./Reveal";
 import { ContadorOferta } from "./ContadorOferta";
 import { Negrito } from "./Negrito";
-import { formatarFimBF, REGRA_PRAZO, TEM_PRAZO } from "../../lib/config";
+import { formatarFimBF, REGRA_PRAZO, TEM_PRAZO, type PlanoId } from "../../lib/config";
 import { buildCheckoutUrl, checkoutHrefEstatico } from "../../lib/checkout";
 import { handleCheckoutClick } from "../../lib/analytics";
 import type {
@@ -21,11 +21,11 @@ function CardPlano({
   className = "",
 }: {
   plano: PlanoOferta;
-  planoId: "mensal" | "anual";
+  planoId: PlanoId;
   destaque?: boolean;
   className?: string;
 }) {
-  const source = planoId === "anual" ? "plano_anual" : "plano_mensal";
+  const source = "plano_anual";
   // href já completo (com utm_*, src, sck) depois de montar no cliente.
   const [href, setHref] = useState(() => checkoutHrefEstatico(planoId));
   useEffect(() => setHref(buildCheckoutUrl(planoId)), [planoId]);
@@ -190,11 +190,10 @@ export function SectionOferta({
           </div>
         </Reveal>
 
-        {/* Planos: anual primeiro no mobile; no desktop, anual à esquerda */}
+        {/* Plano: só o anual, centralizado */}
         <Reveal delay={160}>
-          <div className="mx-auto mt-12 grid max-w-4xl gap-8 md:mt-14 md:grid-cols-2 md:gap-7">
+          <div className="mx-auto mt-12 max-w-md md:mt-14">
             <CardPlano plano={planos.anual} planoId="anual" destaque />
-            <CardPlano plano={planos.mensal} planoId="mensal" />
           </div>
         </Reveal>
 

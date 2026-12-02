@@ -18,7 +18,7 @@
 - [x] Componentes: Resumo, Passos7, DoisCaminhos (novos); demais reescritos
 - [x] Build OK + typecheck limpo
 - [x] Mobile 390px: todas as seções conferidas, sem rolagem horizontal
-- [x] Checkout: anual off=bfcr3ntt, mensal off=5int9ubm, UTMs/src/sck repassados
+- [x] Checkout: anual off=bfcr3ntt, UTMs/src/sck repassados
 - [x] Nenhum contador/data visível com REGRA_PRAZO vazia
 
 ## Antes de publicar (pendências do usuário, em src/lib/config.ts)

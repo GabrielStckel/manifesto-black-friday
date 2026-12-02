@@ -6,7 +6,7 @@ export type Meta = {
 };
 
 export type CtaBar = {
-  /** Texto principal à esquerda (ex.: "Anual 12x R$ 79 · Mensal R$ 97"). */
+  /** Texto principal à esquerda (ex.: "12x de R$ 79 no anual"). */
   resumo: string;
   /** Linha menor abaixo do resumo (escondida em telas muito estreitas). */
   detalhe: string;
@@ -169,12 +169,12 @@ export type SectionParaQuem = {
 
 export type PlanoOferta = {
   rotulo: string;
-  /** Selo opcional exibido acima do card (ex.: "MAIS EM CONTA QUE O MENSAL"). */
+  /** Selo opcional exibido acima do card (ex.: "OFERTA ESPECIAL"). */
   selo?: string;
   /** Linha acima do preço (ex.: "12x de"). */
   precoPre?: string;
   preco: string;
-  /** Linha ao lado/abaixo do preço (ex.: "por mês"). */
+  /** Linha ao lado/abaixo do preço (ex.: "no ano"). */
   precoPos?: string;
   /** Linha de apoio sob o preço. */
   linha: string;
@@ -190,7 +190,6 @@ export type SectionOferta = {
   inclui: { rotulo: string; texto: string }[];
   planos: {
     anual: PlanoOferta;
-    mensal: PlanoOferta;
   };
   garantia: {
     selo: string;

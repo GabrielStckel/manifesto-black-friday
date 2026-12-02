@@ -5,20 +5,20 @@ import jonas720 from "../assets/jonas-peres-720.webp.asset.json";
 // Textos com **trecho** rendem o trecho em negrito/destaque (ver Negrito.tsx).
 export const manifesto: ManifestoContent = {
   meta: {
-    title: "Black Friday do Manifesto Sistêmico: 12x de R$ 79 ou R$ 97/mês",
-    description: "Black Friday do Manifesto Sistêmico: pela primeira vez por assinatura, 12x de R$ 79 no anual ou R$ 97 por mês, com garantia de 7 dias.",
-    ogTitle: "Black Friday do Manifesto Sistêmico: 12x de R$ 79 ou R$ 97/mês",
-    ogDescription: "Black Friday do Manifesto Sistêmico: pela primeira vez por assinatura, 12x de R$ 79 no anual ou R$ 97 por mês, com garantia de 7 dias.",
+    title: "Black Friday do Manifesto Sistêmico: 12x de R$ 79 no plano anual",
+    description: "Black Friday do Manifesto Sistêmico: pela primeira vez por assinatura, em 12x de R$ 79 no plano anual, com garantia de 7 dias.",
+    ogTitle: "Black Friday do Manifesto Sistêmico: 12x de R$ 79 no plano anual",
+    ogDescription: "Black Friday do Manifesto Sistêmico: pela primeira vez por assinatura, em 12x de R$ 79 no plano anual, com garantia de 7 dias.",
   },
   ctaBar: {
-    resumo: "12x R$ 79 ou R$ 97/mês",
+    resumo: "12x de R$ 79 no anual",
     detalhe: "Black Friday do Manifesto · garantia de 7 dias",
-    botao: "Ver planos",
+    botao: "Ver o plano",
   },
   hero: {
     badge: "BLACK FRIDAY · MANIFESTO SISTÊMICO",
     h1: "Você já entendeu o seu padrão. Por que ele continua voltando?",
-    cta: "Ver os planos da Black Friday",
+    cta: "Ver o plano anual",
     microtexto: "Acesso no Hotmart Club logo após a confirmação do pagamento · Garantia de 7 dias",
   },
   sections: [
@@ -28,10 +28,10 @@ export const manifesto: ManifestoContent = {
       titulo: "A Black Friday do Manifesto, em resumo",
       blocos: [
         { rotulo: "O QUE É", texto: "Um streaming de autoconhecimento sistêmico no Hotmart Club: **4 trilhas** em ordem, com exercícios, **vivências ao vivo a cada dois meses** com o Jonas e a equipe, e uma **comunidade de membros**." },
-        { rotulo: "O QUE MUDA AGORA", texto: "Até hoje, a entrada era um pagamento único de R$ 997, por 1 ano de acesso. Nesta Black Friday, **pela primeira vez, dá para entrar por assinatura** e começar com menos." },
-        { rotulo: "QUANTO CUSTA", texto: "**12x de R$ 79** no anual (R$ 948 por ano) ou **R$ 97 por mês**. Garantia de 7 dias nos dois planos." },
+        { rotulo: "O QUE MUDA AGORA", texto: "Até hoje, a entrada era um pagamento único de R$ 997, por 1 ano de acesso. Nesta Black Friday, **pela primeira vez, dá para entrar por assinatura**, em 12 parcelas de R$ 79." },
+        { rotulo: "QUANTO CUSTA", texto: "**12x de R$ 79** no plano anual (R$ 948 por ano), com garantia de 7 dias." },
       ],
-      cta: "Escolher meu plano",
+      cta: "Ver o plano anual",
       nota: "Prefere entender antes? O argumento completo está logo abaixo.",
       notaComVsl: "Prefere entender antes? O argumento completo está logo abaixo, e no vídeo acima.",
     },
@@ -163,7 +163,7 @@ export const manifesto: ManifestoContent = {
     },
     {
       kind: "paraQuem", fundo: "dark",
-      eyebrow: "ANTES DE ESCOLHER O PLANO",
+      eyebrow: "ANTES DE ENTRAR",
       titulo: "Para quem é, e para quem não é",
       paraVoce: [
         "Percebe que repete escolhas que já decidiu não repetir.",
@@ -177,10 +177,10 @@ export const manifesto: ManifestoContent = {
     },
     {
       kind: "oferta", fundo: "dark",
-      titulo: "Escolha como entrar no Manifesto",
+      titulo: "Como entrar no Manifesto",
       porQueAgora: {
         rotulo: "POR QUE AGORA",
-        texto: "Até hoje, a entrada no Manifesto era um pagamento único de **R$ 997**, por 1 ano de acesso. Nesta Black Friday, pela primeira vez, dá para entrar por assinatura e começar com menos: **R$ 97 por mês**, ou **12x de R$ 79** no anual. Você decide com a experiência na mão.",
+        texto: "Até hoje, a entrada no Manifesto era um pagamento único de **R$ 997**, por 1 ano de acesso. Nesta Black Friday, pela primeira vez, dá para entrar por assinatura: **12x de R$ 79** no plano anual (R$ 948 no ano). Você decide com a experiência na mão.",
       },
       inclui: [
         { rotulo: "PROFUNDIDADE", texto: "As 4 trilhas completas no Hotmart Club, com exercícios práticos." },
@@ -190,28 +190,15 @@ export const manifesto: ManifestoContent = {
       planos: {
         anual: {
           rotulo: "PLANO ANUAL",
-          selo: "MAIS EM CONTA QUE O MENSAL",
           precoPre: "12x de",
           preco: "R$ 79",
           linha: "R$ 948 por ano, sem juros · cerca de R$ 2,60 por dia",
           itens: [
-            "R$ 216 a menos que 12 meses do mensal (R$ 1.164)",
             "Todo o Manifesto: trilhas, vivências ao vivo e comunidade",
+            "1 ano de acesso, no celular ou no computador",
             "Renova automaticamente a cada 12 meses, com aviso por e-mail antes",
           ],
           cta: "Quero o anual por 12x de R$ 79",
-        },
-        mensal: {
-          rotulo: "PLANO MENSAL",
-          preco: "R$ 97",
-          precoPos: "por mês",
-          linha: "Sem permanência mínima",
-          itens: [
-            "Cancele quando quiser, em poucos cliques",
-            "Todo o Manifesto: trilhas, vivências ao vivo e comunidade",
-            "Renova automaticamente todo mês",
-          ],
-          cta: "Começar pelo mensal",
         },
       },
       garantia: {
@@ -226,10 +213,10 @@ export const manifesto: ManifestoContent = {
       titulo: "As 4 trilhas para ir fundo, encontros ao vivo para manter a constância e uma comunidade para não fazer isso sozinho",
       cards: [
         { titulo: "Fechar esta página", texto: "E seguir tentando sair do lugar como antes, com mais uma informação." },
-        { titulo: "Entrar no Manifesto agora", texto: "Por 12x de R$ 79 no anual ou R$ 97 por mês, e decidir com a experiência na mão. Se não fizer sentido em 7 dias, você pede o reembolso.", destaque: true },
+        { titulo: "Entrar no Manifesto agora", texto: "Por 12x de R$ 79 no plano anual, e decidir com a experiência na mão. Se não fizer sentido em 7 dias, você pede o reembolso.", destaque: true },
       ],
       cta: "Quero entrar no Manifesto",
-      microtexto: "Garantia de 7 dias nos dois planos",
+      microtexto: "Garantia de 7 dias",
     },
     {
       kind: "faq", fundo: "light",
@@ -241,15 +228,14 @@ export const manifesto: ManifestoContent = {
         { pergunta: "Eu já faço terapia. O Manifesto substitui?", resposta: "Não. O Manifesto é conteúdo educativo de autoconhecimento e não substitui acompanhamento psicológico ou médico. Dá para estudar em paralelo, como outro ângulo para observar os seus padrões." },
         { pergunta: "Não tenho tempo. Consigo acompanhar?", resposta: "Sim. As trilhas ficam no Hotmart Club e você assiste quando puder, no celular ou no computador. As vivências ao vivo ficam gravadas." },
         { pergunta: "Preciso saber física ou filosofia?", resposta: "Não. O Jonas explica conceitos profundos de forma didática, com exemplos de relacionamentos, carreira e dinheiro." },
-        { pergunta: "Qual a diferença entre o mensal e o anual?", resposta: "O conteúdo é o mesmo. O anual sai por 12x de R$ 79 (R$ 948 no ano), R$ 216 a menos que 12 meses do mensal. O mensal custa R$ 97 e não tem permanência mínima." },
-        { pergunta: "A assinatura renova sozinha?", resposta: "Sim, no período do plano: a cada 12 meses no anual e todo mês no mensal. Avisamos por e-mail antes da renovação do anual, e você pode cancelar na sua conta Hotmart. O acesso segue até o fim do período já pago." },
-        { pergunta: "E se eu cancelar o anual depois da garantia?", resposta: "O cancelamento impede a próxima renovação, e o seu acesso segue até o fim dos 12 meses. As parcelas do ano já contratado continuam, porque o anual é um pagamento de R$ 948 dividido em 12x. Se você quer poder parar a qualquer mês, o mensal é o plano certo." },
-        { pergunta: "Como funciona a garantia?", resposta: "Você tem 7 dias, contados da compra, para experimentar. Se sentir que não é para você, peça o reembolso na sua conta Hotmart: devolvemos 100% da primeira cobrança e encerramos a assinatura. Vale para os dois planos." },
+        { pergunta: "A assinatura renova sozinha?", resposta: "Sim, a cada 12 meses. Avisamos por e-mail antes da renovação, e você pode cancelar na sua conta Hotmart. O acesso segue até o fim do período já pago." },
+        { pergunta: "E se eu cancelar depois da garantia?", resposta: "O cancelamento impede a próxima renovação, e o seu acesso segue até o fim dos 12 meses. As parcelas do ano já contratado continuam, porque o plano anual é um pagamento de R$ 948 dividido em 12x." },
+        { pergunta: "Como funciona a garantia?", resposta: "Você tem 7 dias, contados da compra, para experimentar. Se sentir que não é para você, peça o reembolso na sua conta Hotmart: devolvemos 100% da primeira cobrança e encerramos a assinatura." },
         { pergunta: "Quando vou ter acesso?", resposta: "Logo após a confirmação do pagamento, no e-mail usado na compra." },
-        { pergunta: "Já comprei o Manifesto por R$ 997. O que muda para mim?", resposta: "Nada. O seu acesso segue até a data contratada, nas condições em que você comprou. Se o seu acesso já venceu, você pode voltar por um dos planos da Black Friday." },
+        { pergunta: "Já comprei o Manifesto por R$ 997. O que muda para mim?", resposta: "Nada. O seu acesso segue até a data contratada, nas condições em que você comprou. Se o seu acesso já venceu, você pode voltar pelo plano anual." },
       ],
-      cta: "Ver os planos da Black Friday",
-      microtexto: "12x de R$ 79 no anual ou R$ 97 por mês · Garantia de 7 dias",
+      cta: "Ver o plano anual",
+      microtexto: "12x de R$ 79 no plano anual · Garantia de 7 dias",
     },
     { kind: "rodape", fundo: "dark", marca: "Manifesto Sistêmico", copyright: "© Manifesto Sistêmico. Todos os direitos reservados." },
   ],

@@ -8,7 +8,6 @@ export const GTM_ID = "GTM-NKZC78Q3";
 
 // Códigos de oferta (off) de cada plano no checkout.
 export const PLANOS = {
-  mensal: { off: "5int9ubm" },
   anual: { off: "bfcr3ntt" },
 } as const;
 
